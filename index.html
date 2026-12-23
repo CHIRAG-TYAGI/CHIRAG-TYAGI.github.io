@@ -1,460 +1,548 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chirag Tyagi | Lead Data &amp; AI Systems Engineer</title>
+  <title>Chirag Tyagi — Lead Data &amp; AI Systems Engineer</title>
   <meta name="description" content="Portfolio of Chirag Tyagi — Lead Data & AI Systems Engineer with 13+ years architecting large-scale BFSI data platforms (On-Prem, Azure, GCP, Snowflake) and Production Agentic RAG systems." />
-  <meta property="og:title" content="Chirag Tyagi | Lead Data & AI Systems Engineer" />
-  <meta property="og:description" content="13+ years in Large-Scale Big Data Platforms (Spark, Snowflake, Azure, GCP) & Production Agentic RAG / FastAPI Systems." />
-  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header" id="top">
-    <div class="container nav-bar">
-      <a href="#top" class="brand" aria-label="Chirag Tyagi Home">
-        <span class="brand-mark">CT</span>
-        <span class="brand-name">Chirag Tyagi</span>
+  <!-- Floating Editorial Pill Navigation -->
+  <header class="nav-shell" id="top">
+    <nav class="nav-pill" id="navPill" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true">CT</span>
+        <span class="brand-text">chirag.tyagi</span>
       </a>
 
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
-        <a href="#architecture">Architecture</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#connect">Connect</a>
-      </nav>
+      <div class="nav-links" id="navLinks">
+        <a href="#work" data-nav="work">Work</a>
+        <a href="#principles" data-nav="principles">Principles</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#skills" data-nav="skills">Stack</a>
+        <a href="#connect" data-nav="connect">Connect</a>
+      </div>
 
-      <div class="nav-actions">
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle Light/Dark theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <a class="btn btn-sm btn-outline hide-mobile" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn btn-sm btn-primary hide-mobile" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <button class="icon-btn mobile-menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <div class="nav-cta">
+        <a class="nav-gh hide-sm" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn-pill btn-cobalt" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">Let's connect</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
-    </div>
+    </nav>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="pill-badge">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Lead Data &amp; AI Systems Engineer &bull; 13+ Years &bull; Noida, India
-          </div>
-          <h1>
-            Architecting <span class="gradient-text">Large-Scale Data Platforms</span> &amp; Production <span class="gradient-text">Agentic AI</span>.
-          </h1>
-          <p class="hero-lead">
-            Lead Software Engineer delivering enterprise BFSI cloud migrations, distributed Spark &amp; Snowflake pipelines across
-            <strong>On-Prem, Azure, and GCP</strong>—and building production <strong>Hybrid RAG</strong>, <strong>MCP tool servers</strong>,
-            and <strong>LangGraph</strong> agent systems.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#projects">Explore Projects</a>
-            <a class="btn btn-outline" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-              GitHub Profile
-            </a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
-          </div>
+    <!-- 1. Editorial Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-aura" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="status-pill reveal">
+          <span class="live-dot" aria-hidden="true"></span>
+          Open to Lead / Principal Data &amp; AI Architect Roles &middot; Hybrid (Delhi NCR)
         </div>
 
-        <aside class="hero-card" aria-label="Engineering Highlights">
-          <div class="code-window-bar">
-            <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
-            <span class="window-title">system_profile.json</span>
+        <h1 class="hero-title reveal">
+          Architecting <span class="ink-highlight">large-scale</span> data platforms.
+          <span class="muted-line">Shipping production <span class="cobalt-underline">Agentic AI</span>.</span>
+        </h1>
+
+        <p class="hero-sub reveal">
+          Lead Software Engineer with <strong>13+ years</strong> modernizing Tier-1 Banking &amp; Financial Services data lakes across
+          <strong>On-Prem Hadoop, Azure, GCP, and Snowflake</strong>—and engineering grounded <strong>Hybrid RAG</strong>, <strong>MCP tool servers</strong>, and <strong>LangGraph</strong> workflows.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn-pill btn-dark" href="#work">Explore Case Studies &darr;</a>
+          <a class="btn-pill btn-outline" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            GitHub
+          </a>
+          <a class="btn-pill btn-outline" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <div class="meta-cell">
+            <span class="mono-label">LOCATION</span>
+            <strong>Noida &middot; Delhi NCR</strong>
           </div>
-          <pre class="profile-code"><code>{
-  <span class="k">"role"</span>: <span class="s">"Lead Data &amp; AI Systems Engineer"</span>,
-  <span class="k">"experience"</span>: <span class="s">"13+ Years (Tier-1 BFSI)"</span>,
-  <span class="k">"data_platforms"</span>: [
-    <span class="s">"Spark (8+y)"</span>, <span class="s">"PySpark (7+y)"</span>, <span class="s">"Hive (10+y)"</span>,
-    <span class="s">"SQL (12+y)"</span>, <span class="s">"Snowflake"</span>, <span class="s">"Azure"</span>, <span class="s">"GCP"</span>
-  ],
-  <span class="k">"ai_systems"</span>: [
-    <span class="s">"Hybrid RAG (Qdrant + BM25 + RRF)"</span>,
-    <span class="s">"MCP 2.x"</span>, <span class="s">"LangGraph"</span>, <span class="s">"FastAPI"</span>
-  ],
-  <span class="k">"work_mode"</span>: <span class="s">"Hybrid (Delhi NCR)"</span>
-}</code></pre>
-        </aside>
+          <div class="meta-cell">
+            <span class="mono-label">CURRENT ROLE</span>
+            <strong>Lead Software Engineer @ Impetus</strong>
+          </div>
+          <div class="meta-cell">
+            <span class="mono-label">CORE DOMAINS</span>
+            <strong>Big Data &middot; Cloud ETL &middot; Agentic RAG</strong>
+          </div>
+        </div>
       </div>
 
-      <!-- Impact Metrics Strip -->
-      <div class="container metrics-strip">
-        <div class="metric-card">
-          <div class="metric-val">13+ Yrs</div>
-          <div class="metric-lbl">Enterprise Data Engineering across Impetus, IBM, TCS, Mastercard &amp; Capgemini</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">50% Gain</div>
-          <div class="metric-lbl">Operational efficiency boost optimizing the Ability-to-Pay (ATP) calculation engine</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">Multi-Cloud</div>
-          <div class="metric-lbl">Large-scale On-Prem Hadoop migrations to Azure Databricks, Snowflake &amp; GCP BigQuery</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">RAG + MCP</div>
-          <div class="metric-lbl">Self-hosted GPU inference, Hybrid Qdrant retrieval, Vision OCR &amp; LangGraph agents</div>
+      <!-- Subtle Editorial Marquee -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span>APACHE SPARK</span><span class="sep">&diams;</span>
+          <span>SNOWFLAKE &amp; SNOWPARK</span><span class="sep">&diams;</span>
+          <span>AZURE DATABRICKS</span><span class="sep">&diams;</span>
+          <span>GCP BIGQUERY &amp; DATAFLOW</span><span class="sep">&diams;</span>
+          <span>HYBRID QDRANT RAG</span><span class="sep">&diams;</span>
+          <span>MCP 2.X SERVERS</span><span class="sep">&diams;</span>
+          <span>LANGGRAPH AGENTS</span><span class="sep">&diams;</span>
+          <span>FASTAPI MICROSERVICES</span><span class="sep">&diams;</span>
+          <span>APACHE SPARK</span><span class="sep">&diams;</span>
+          <span>SNOWFLAKE &amp; SNOWPARK</span><span class="sep">&diams;</span>
+          <span>AZURE DATABRICKS</span><span class="sep">&diams;</span>
+          <span>GCP BIGQUERY &amp; DATAFLOW</span><span class="sep">&diams;</span>
+          <span>HYBRID QDRANT RAG</span><span class="sep">&diams;</span>
+          <span>MCP 2.X SERVERS</span><span class="sep">&diams;</span>
+          <span>LANGGRAPH AGENTS</span><span class="sep">&diams;</span>
+          <span>FASTAPI MICROSERVICES</span><span class="sep">&diams;</span>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Architecture Blueprints -->
-    <section class="section alt-bg" id="architecture">
+    <!-- 2. Obsidian Impact Ledger -->
+    <section class="obsidian-band" id="impact">
       <div class="container">
-        <div class="section-head">
+        <div class="band-head reveal">
           <div>
-            <span class="eyebrow">System Blueprints</span>
-            <h2>Production Architectures Built</h2>
+            <span class="mono-eyebrow light">&mdash; 01 / SCALE &amp; PROOF</span>
+            <h2 class="light-h2">Built across five enterprise tiers.</h2>
           </div>
-          <div class="arch-tabs" role="tablist" aria-label="Architecture blueprints">
-            <button class="arch-tab active" type="button" data-arch="gcp" role="tab" aria-selected="true">Banking On-Prem &rarr; GCP</button>
-            <button class="arch-tab" type="button" data-arch="rag" role="tab" aria-selected="false">Hybrid Agentic RAG + MCP</button>
-          </div>
+          <p class="band-note">Verifiable engineering tenure across Tier-1 BFSI platforms and open-source AI architectures.</p>
         </div>
 
-        <div class="arch-panel active" id="arch-gcp" role="tabpanel">
-          <p class="arch-desc">
-            Migrating a leading banking client's large-scale enterprise application &amp; batch ETL from on-premises Hadoop/Hive/Spark to Google Cloud Platform with automated reconciliation and zero-disruption cutover.
-          </p>
-          <div class="flow-row">
-            <div class="flow-node">
-              <span class="node-tag">Source</span>
-              <strong>On-Prem Hadoop Cluster</strong>
-              <span>HDFS, HiveQL, Spark Batch, Sqoop</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node">
-              <span class="node-tag">Staging &amp; Transfer</span>
-              <strong>Google Cloud Storage</strong>
-              <span>Partitioned Parquet &amp; Checksums</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node">
-              <span class="node-tag">Compute &amp; Transform</span>
-              <strong>Dataproc &amp; Dataflow</strong>
-              <span>PySpark / Spark SQL Refactoring</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node highlight">
-              <span class="node-tag">Serving &amp; Audit</span>
-              <strong>BigQuery Warehouse</strong>
-              <span>Reconciliation &amp; Query Tuning</span>
-            </div>
+        <div class="impact-grid">
+          <div class="impact-card reveal">
+            <span class="mono-label">TENURE</span>
+            <div class="impact-num" data-count="13" data-suffix="+ Yrs">13+ Yrs</div>
+            <p>Delivering mission-critical data platforms at Impetus, IBM, TCS, Mastercard &amp; Capgemini.</p>
           </div>
-        </div>
-
-        <div class="arch-panel" id="arch-rag" role="tabpanel">
-          <p class="arch-desc">
-            End-to-end local-first Agentic RAG platform combining embedded Qdrant hybrid fusion, neural reranking, MCP 2.x tool calling, and SSE-streamed LLM inference on remote Kaggle T4 x2 / Modal GPUs.
-          </p>
-          <div class="flow-row">
-            <div class="flow-node">
-              <span class="node-tag">Ingestion</span>
-              <strong>PyMuPDF + Chunker</strong>
-              <span>SHA-256 Dedupe + Dense &amp; BM25</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node">
-              <span class="node-tag">Hybrid Retrieval</span>
-              <strong>Qdrant Prefetch + RRF</strong>
-              <span>Qwen3-Embed-0.6B + Sparse IDF</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node">
-              <span class="node-tag">Rerank &amp; Tools</span>
-              <strong>Neural Reranker + MCP</strong>
-              <span>Qwen3-Reranker + mcp 2.x stdio</span>
-            </div>
-            <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-            <div class="flow-node highlight">
-              <span class="node-tag">Grounded UI</span>
-              <strong>FastAPI SSE + Flow Map</strong>
-              <span>Qwen3:8B Streaming + Citations</span>
-            </div>
+          <div class="impact-card reveal">
+            <span class="mono-label">PERFORMANCE</span>
+            <div class="impact-num accent-emerald" data-count="50" data-suffix="%">50%</div>
+            <p>Operational efficiency gain optimizing the Ability-to-Pay (ATP) calculation engine at Impetus.</p>
+          </div>
+          <div class="impact-card reveal">
+            <span class="mono-label">MIGRATIONS</span>
+            <div class="impact-num">3 Clouds</div>
+            <p>On-Prem Hadoop/Hive modernized onto Azure Databricks, Snowflake, and GCP BigQuery/Dataproc.</p>
+          </div>
+          <div class="impact-card reveal">
+            <span class="mono-label">GENAI SYSTEMS</span>
+            <div class="impact-num">RAG + MCP</div>
+            <p>Hybrid Qdrant retrieval (BM25 + RRF), neural reranking, Vision OCR &amp; self-hosted GPU serving.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
+    <!-- 3. Selected Case Studies & Interactive Blueprints -->
+    <section class="section-light hairline-top" id="work">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="eyebrow">Selected Work</span>
-            <h2>Featured Projects &amp; Systems</h2>
+            <span class="mono-eyebrow">&mdash; 02 / SELECTED WORK</span>
+            <h2>Systems &amp; case studies <span class="muted-inline">shipped end-to-end.</span></h2>
           </div>
-          <div class="filter-group" role="group" aria-label="Filter projects">
-            <button class="filter-btn active" type="button" data-filter="all">All</button>
-            <button class="filter-btn" type="button" data-filter="data">Big Data &amp; Cloud</button>
-            <button class="filter-btn" type="button" data-filter="ai">GenAI &amp; Agents</button>
+          <div class="filter-pills" role="group" aria-label="Filter case studies">
+            <button class="pill-btn active" type="button" data-filter="all">All (4)</button>
+            <button class="pill-btn" type="button" data-filter="data">Big Data &amp; Cloud</button>
+            <button class="pill-btn" type="button" data-filter="ai">GenAI &amp; Agents</button>
           </div>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card" data-category="data">
-            <div class="project-top">
-              <span class="project-badge">Enterprise Banking Migration</span>
-              <span class="project-period">2024 – 2025</span>
+        <div class="case-list">
+          <article class="case-row reveal" data-category="data">
+            <div class="case-num">01</div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="tag-pill cobalt">Enterprise Banking &bull; Cloud Migration</span>
+                <span class="mono-date">2024 &ndash; 2025</span>
+              </div>
+              <h3>Enterprise Banking Application Migration (On-Prem Hadoop &rarr; GCP)</h3>
+              <p>
+                Migrated a leading banking client's large-scale enterprise data application and batch ETL workloads from on-premises Hadoop, Hive, and Spark to Google Cloud Platform (Cloud Storage, Dataproc, Dataflow, BigQuery), implementing automated schema/row reconciliation, query optimization, and zero-disruption production cutover.
+              </p>
+              <div class="chip-row">
+                <span>GCP BigQuery</span><span>Dataproc</span><span>Dataflow</span><span>Cloud Storage</span><span>Apache Spark</span><span>Hive</span>
+              </div>
             </div>
-            <h3>Enterprise Banking Application Migration (On-Prem Hadoop &rarr; GCP)</h3>
-            <p>
-              Migrated a leading banking client's large-scale enterprise data application and batch ETL workloads from on-premises Hadoop, Hive, and Spark to Google Cloud Platform (Cloud Storage, Dataproc, Dataflow, BigQuery), implementing automated data reconciliation, query tuning, and seamless production cutover.
-            </p>
-            <div class="tag-list">
-              <span>GCP BigQuery</span><span>Dataproc</span><span>Dataflow</span><span>Cloud Storage</span><span>Spark</span><span>Hive</span>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="ai">
-            <div class="project-top">
-              <span class="project-badge ai">Open Source &bull; CI Verified</span>
-              <a class="repo-link" href="https://github.com/CHIRAG-TYAGI/genai-zero-to-production" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-            </div>
-            <h3>GenAI: Zero to Production (Hybrid Agentic RAG &amp; Vision OCR)</h3>
-            <p>
-              Production Agentic RAG using embedded Qdrant (Dense + Sparse BM25 + RRF), Qwen3-Reranker-0.6B, official MCP 2.x stdio tools, FastAPI Web UI with live flow visualizer, and Vision OCR (<code>qwen2.5vl:7b</code>) with Pydantic math guardrails—backed by Kaggle T4 x2 / Modal GPU servers and GitHub Actions CI.
-            </p>
-            <div class="tag-list">
-              <span>Python</span><span>FastAPI</span><span>Qdrant</span><span>MCP 2.x</span><span>Vision OCR</span><span>Pytest</span>
+            <div class="case-action">
+              <button class="circle-arrow" type="button" data-open-arch="gcp" title="Inspect architecture flow" aria-label="Inspect GCP migration architecture">&rarr;</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="ai">
-            <div class="project-top">
-              <span class="project-badge ai">Open Source</span>
-              <a class="repo-link" href="https://github.com/CHIRAG-TYAGI/ai-agents-zero-to-architect" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          <article class="case-row reveal" data-category="ai">
+            <div class="case-num">02</div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="tag-pill emerald">Open Source &bull; CI Verified</span>
+                <span class="mono-date">2026</span>
+              </div>
+              <h3>GenAI: Zero to Production &mdash; Hybrid Agentic RAG &amp; Vision OCR</h3>
+              <p>
+                Production Agentic RAG combining embedded Qdrant (Dense + Sparse BM25 + RRF), Qwen3-Reranker-0.6B, official MCP 2.x stdio tools, FastAPI Web UI with live flow visualizer, and Vision OCR (<code>qwen2.5vl:7b</code> + Pydantic math guardrails)—backed by Kaggle T4 x2 / Modal GPU servers, pytest, and GitHub Actions CI.
+              </p>
+              <div class="chip-row">
+                <span>Python</span><span>FastAPI</span><span>Qdrant</span><span>MCP 2.x</span><span>Vision OCR</span><span>Pytest</span>
+              </div>
             </div>
-            <h3>AI Agents: Zero to Architect</h3>
-            <p>
-              Multi-framework agent engineering suite covering stateful graph orchestration, tool calling, memory patterns, and retrieval pipelines across LangGraph, Google ADK, CrewAI, and LangChain LCEL with runnable Python capstones.
-            </p>
-            <div class="tag-list">
-              <span>LangGraph</span><span>Google ADK</span><span>CrewAI</span><span>LangChain LCEL</span><span>Python</span>
+            <div class="case-action">
+              <a class="circle-arrow" href="https://github.com/CHIRAG-TYAGI/genai-zero-to-production" target="_blank" rel="noopener noreferrer" aria-label="Open genai-zero-to-production on GitHub">&nearr;</a>
             </div>
           </article>
 
-          <article class="project-card" data-category="data">
-            <div class="project-top">
-              <span class="project-badge">Enterprise BFSI Data Lake</span>
-              <span class="project-period">2022 – Present</span>
+          <article class="case-row reveal" data-category="ai">
+            <div class="case-num">03</div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="tag-pill emerald">Open Source &bull; Multi-Agent</span>
+                <span class="mono-date">2026</span>
+              </div>
+              <h3>AI Agents: Zero to Architect</h3>
+              <p>
+                Multi-framework agent engineering suite implementing stateful graph orchestration, tool calling, memory patterns, and retrieval pipelines across LangGraph, Google ADK, CrewAI, and LangChain LCEL with runnable banking capstones.
+              </p>
+              <div class="chip-row">
+                <span>LangGraph</span><span>Google ADK</span><span>CrewAI</span><span>LangChain LCEL</span><span>Python</span>
+              </div>
             </div>
-            <h3>Enterprise Cloud Data Lake &amp; Azure / Snowflake Modernization</h3>
-            <p>
-              Architected centralized enterprise data lakes and high-performance PySpark, Spark, and Snowflake (Snowpark, Snowpipe) ETL/ELT pipelines across Azure Databricks, Azure Data Factory, and ADLS, including optimizing the Ability-to-Pay (ATP) engine for a 50% efficiency gain.
-            </p>
-            <div class="tag-list">
-              <span>Snowflake</span><span>Snowpark</span><span>Azure Databricks</span><span>ADF</span><span>PySpark</span><span>SQL</span>
+            <div class="case-action">
+              <a class="circle-arrow" href="https://github.com/CHIRAG-TYAGI/ai-agents-zero-to-architect" target="_blank" rel="noopener noreferrer" aria-label="Open ai-agents-zero-to-architect on GitHub">&nearr;</a>
             </div>
           </article>
+
+          <article class="case-row reveal" data-category="data">
+            <div class="case-num">04</div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="tag-pill cobalt">BFSI Data Lake &bull; 50% Efficiency Gain</span>
+                <span class="mono-date">2022 &ndash; Present</span>
+              </div>
+              <h3>Enterprise Cloud Data Lake &amp; Azure / Snowflake Modernization</h3>
+              <p>
+                Architected centralized enterprise data lakes and high-performance PySpark, Spark, and Snowflake (Snowpark, Snowpipe) ETL/ELT pipelines across Azure Databricks, Azure Data Factory, and ADLS, including optimizing the Ability-to-Pay (ATP) calculation engine for a 50% efficiency improvement.
+              </p>
+              <div class="chip-row">
+                <span>Snowflake</span><span>Snowpark</span><span>Azure Databricks</span><span>ADF</span><span>PySpark</span><span>SQL</span>
+              </div>
+            </div>
+            <div class="case-action">
+              <a class="circle-arrow" href="#experience" aria-label="View experience details">&darr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Architecture Blueprint Switcher -->
+        <div class="blueprint-box reveal" id="blueprintBox">
+          <div class="blueprint-head">
+            <div>
+              <span class="mono-label">INTERACTIVE ARCHITECTURE BLUEPRINT</span>
+              <h3>Data &amp; Inference Flow</h3>
+            </div>
+            <div class="arch-switch" role="tablist" aria-label="Architecture blueprints">
+              <button class="arch-tab active" type="button" data-arch="gcp" role="tab" aria-selected="true">Banking Hadoop &rarr; GCP</button>
+              <button class="arch-tab" type="button" data-arch="rag" role="tab" aria-selected="false">Hybrid Agentic RAG + MCP</button>
+            </div>
+          </div>
+
+          <div class="arch-panel active" id="arch-gcp" role="tabpanel">
+            <div class="flow-grid">
+              <div class="flow-step">
+                <span class="mono-label">01. SOURCE</span>
+                <strong>On-Prem Hadoop</strong>
+                <p>HDFS, HiveQL, Spark Batch &amp; Sqoop Ingestion</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step">
+                <span class="mono-label">02. STAGING</span>
+                <strong>Cloud Storage</strong>
+                <p>Partitioned Parquet &amp; Checksum Verification</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step">
+                <span class="mono-label">03. COMPUTE</span>
+                <strong>Dataproc &amp; Dataflow</strong>
+                <p>Refactored PySpark &amp; Spark SQL Pipelines</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step accent-step">
+                <span class="mono-label">04. WAREHOUSE</span>
+                <strong>BigQuery Serving</strong>
+                <p>Automated Reconciliation &amp; Query Tuning</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="arch-panel" id="arch-rag" role="tabpanel">
+            <div class="flow-grid">
+              <div class="flow-step">
+                <span class="mono-label">01. INGEST</span>
+                <strong>PyMuPDF + Chunker</strong>
+                <p>SHA-256 Dedupe + Dense &amp; Sparse BM25</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step">
+                <span class="mono-label">02. RETRIEVE</span>
+                <strong>Qdrant Prefetch + RRF</strong>
+                <p>Qwen3-Embed-0.6B + Sublinear TF/IDF</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step">
+                <span class="mono-label">03. RERANK</span>
+                <strong>Reranker + MCP 2.x</strong>
+                <p>Qwen3-Reranker-0.6B &amp; Tool Server</p>
+              </div>
+              <div class="flow-sep" aria-hidden="true">&rarr;</div>
+              <div class="flow-step accent-step">
+                <span class="mono-label">04. SERVE</span>
+                <strong>FastAPI SSE + Flow UI</strong>
+                <p>Qwen3:8B Streaming + Source Citations</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Experience & Education -->
-    <section class="section alt-bg" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Career Track</span>
-            <h2>13+ Years of Engineering Experience</h2>
+    <!-- 4. Sticky Split: Engineering Principles -->
+    <section class="tint-band hairline-top" id="principles">
+      <div class="container split-grid">
+        <div class="split-sticky reveal">
+          <span class="mono-eyebrow">&mdash; 03 / PRINCIPLES</span>
+          <h2>Senior systems thinking.<br /><span class="muted-inline">Zero hype.</span></h2>
+          <p>
+            Thirteen years in regulated banking environments taught me that reliability, reconciliation, and predictable latency matter far more than trendy complexity.
+          </p>
+          <a class="btn-pill btn-dark" href="#connect">Discuss Architecture &rarr;</a>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card reveal">
+            <span class="mono-label">01</span>
+            <h4>Zero-Disruption Cutovers</h4>
+            <p>Every on-prem to Azure/GCP migration ships with row-count checksums, schema drift guards, and parallel validation runs before retiring legacy clusters.</p>
+          </div>
+          <div class="principle-card reveal">
+            <span class="mono-label">02</span>
+            <h4>Optimize Before Scaling Out</h4>
+            <p>Partition pruning, broadcast joins, skew handling, and Spark/SQL plan tuning routinely cut compute cost and turnaround time—such as a 50% ATP engine gain.</p>
+          </div>
+          <div class="principle-card reveal">
+            <span class="mono-label">03</span>
+            <h4>Deterministic AI Guardrails</h4>
+            <p>LLMs extract and synthesize; Python and Pydantic verify math, enforce schemas, and cite exact retrieved chunks—so GenAI pipelines stay auditable.</p>
+          </div>
+          <div class="principle-card reveal">
+            <span class="mono-label">04</span>
+            <h4>Production-First Craft</h4>
+            <p>Clean module boundaries, automated pytest + GitHub Actions CI, SSE streaming for proxy resilience, and explicit failure handling from day one.</p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="timeline">
-          <article class="timeline-card">
-            <div class="timeline-meta">
-              <span class="timeline-date">Sep 2022 – Present</span>
-              <span class="timeline-loc">Noida</span>
+    <!-- 5. Vertical Experience Timeline + Education -->
+    <section class="section-light hairline-top" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-eyebrow">&mdash; 04 / CAREER LEDGER</span>
+            <h2>Experience <span class="muted-inline">&amp; leadership track.</span></h2>
+          </div>
+          <span class="mono-date">2013 &ndash; PRESENT (13+ YRS)</span>
+        </div>
+
+        <div class="v-timeline">
+          <article class="v-item reveal">
+            <div class="v-node" aria-hidden="true"></div>
+            <div class="v-card">
+              <div class="v-top">
+                <div>
+                  <h3>Lead Software Engineer &mdash; Impetus Technologies</h3>
+                  <span class="v-loc">Noida &bull; Full-Time</span>
+                </div>
+                <span class="mono-badge">Sep 2022 &ndash; Present</span>
+              </div>
+              <ul>
+                <li>Delivered multiple large-scale enterprise data migration and modernization initiatives for Tier-1 Banking &amp; Financial Services clients.</li>
+                <li>Architected centralized enterprise data lakes and high-performance Apache Spark, PySpark, and Snowflake (Snowpark, Snowpipe) ETL/ELT pipelines.</li>
+                <li>Optimized the Ability-to-Pay (ATP) calculation engine, achieving a <strong>50% improvement in operational efficiency</strong> while strengthening data accuracy and reporting speed.</li>
+                <li>Led distributed query tuning, resilient ingestion design, and technical mentoring across cross-functional engineering teams.</li>
+              </ul>
             </div>
-            <h3>Lead Software Engineer &mdash; Impetus Technologies</h3>
-            <ul>
-              <li>Delivered multiple large-scale enterprise data migration and modernization initiatives for Tier-1 Banking &amp; Financial Services clients.</li>
-              <li>Architected centralized data lakes and Spark, PySpark, and Snowflake (Snowpark, Snowpipe) ETL/ELT pipelines processing large-scale customer and financial datasets.</li>
-              <li>Optimized the Ability-to-Pay (ATP) calculation engine, achieving a <strong>50% improvement in operational efficiency</strong> and stronger reporting accuracy.</li>
-              <li>Led distributed query tuning, resilient ingestion design, and technical mentoring across cross-functional engineering teams.</li>
-            </ul>
           </article>
 
-          <article class="timeline-card">
-            <div class="timeline-meta">
-              <span class="timeline-date">May 2021 – Aug 2022</span>
+          <article class="v-item reveal">
+            <div class="v-node" aria-hidden="true"></div>
+            <div class="v-card">
+              <div class="v-top">
+                <div>
+                  <h3>Senior Data Engineer &mdash; IBM</h3>
+                  <span class="v-loc">Full-Time</span>
+                </div>
+                <span class="mono-badge">May 2021 &ndash; Aug 2022</span>
+              </div>
+              <ul>
+                <li>Led migration of enterprise on-premises Big Data platforms to Microsoft Azure infrastructure, ensuring seamless transition and operational continuity.</li>
+                <li>Designed and built Azure Data Factory (ADF) pipelines, Azure Data Lake Storage (ADLS) architectures, and Spark-based cloud ETL workflows.</li>
+                <li>Engineered production HiveQL, Apache Spark, Sqoop, and shell-scripted ingestion pipelines for large-scale enterprise datasets.</li>
+              </ul>
             </div>
-            <h3>Senior Data Engineer &mdash; IBM</h3>
-            <ul>
-              <li>Led migration of enterprise on-premises Big Data platforms to Microsoft Azure infrastructure with operational continuity.</li>
-              <li>Built Azure Data Factory (ADF) pipelines, Azure Data Lake Storage (ADLS) architectures, and Spark-based cloud ETL workflows.</li>
-              <li>Engineered production HiveQL, Apache Spark, Sqoop, and shell-scripted ingestion pipelines for large-scale enterprise datasets.</li>
-            </ul>
           </article>
 
-          <article class="timeline-card">
-            <div class="timeline-meta">
-              <span class="timeline-date">Oct 2017 – May 2021</span>
+          <article class="v-item reveal">
+            <div class="v-node" aria-hidden="true"></div>
+            <div class="v-card">
+              <div class="v-top">
+                <div>
+                  <h3>Big Data Developer / Data Engineer &mdash; Tata Consultancy Services (TCS)</h3>
+                  <span class="v-loc">Full-Time</span>
+                </div>
+                <span class="mono-badge">Oct 2017 &ndash; May 2021</span>
+              </div>
+              <ul>
+                <li>Developed and deployed PySpark and Apache Spark applications for large-scale financial data processing, improving throughput and reliability.</li>
+                <li>Constructed scalable Hadoop and Hive ingestion pipelines across on-premises and cloud platforms (Azure/GCP) with automated data quality checks and schema validation.</li>
+                <li>Automated enterprise ETL workflows via Shell scripting, reducing manual operational effort and improving run consistency.</li>
+              </ul>
             </div>
-            <h3>Big Data Developer / Data Engineer &mdash; Tata Consultancy Services (TCS)</h3>
-            <ul>
-              <li>Developed and deployed PySpark and Apache Spark applications for large-scale financial data processing, improving throughput and reliability.</li>
-              <li>Constructed scalable Hadoop and Hive ingestion pipelines across on-premises and cloud platforms (Azure/GCP) with automated data quality checks and schema validation.</li>
-              <li>Automated enterprise ETL workflows using Shell scripting to reduce manual effort and improve run consistency.</li>
-            </ul>
           </article>
 
-          <article class="timeline-card">
-            <div class="timeline-meta">
-              <span class="timeline-date">Jan 2016 – Jul 2017</span>
+          <article class="v-item reveal">
+            <div class="v-node" aria-hidden="true"></div>
+            <div class="v-card">
+              <div class="v-top">
+                <div>
+                  <h3>Software Engineer | Oracle Customer Support &mdash; Mastercard</h3>
+                  <span class="v-loc">Full-Time</span>
+                </div>
+                <span class="mono-badge">Jan 2016 &ndash; Jul 2017</span>
+              </div>
+              <ul>
+                <li>Provided critical Level-3 production support for enterprise Oracle applications, maintaining high availability and SLA compliance for core payment systems.</li>
+                <li>Built Hadoop and Hive landing-to-staging ingestion and merge transformation scripts for large-scale analytical datasets.</li>
+              </ul>
             </div>
-            <h3>Software Engineer | Oracle Customer Support &mdash; Mastercard</h3>
-            <ul>
-              <li>Provided critical Level-3 production support for enterprise Oracle applications, maintaining high availability and SLA compliance for core payment systems.</li>
-              <li>Built Hadoop and Hive landing-to-staging ingestion and merge transformation scripts for large-scale analytical datasets.</li>
-            </ul>
           </article>
 
-          <article class="timeline-card">
-            <div class="timeline-meta">
-              <span class="timeline-date">Apr 2013 – Sep 2015</span>
+          <article class="v-item reveal">
+            <div class="v-node" aria-hidden="true"></div>
+            <div class="v-card">
+              <div class="v-top">
+                <div>
+                  <h3>Associate Consultant / Software Engineer &mdash; Capgemini</h3>
+                  <span class="v-loc">Full-Time</span>
+                </div>
+                <span class="mono-badge">Apr 2013 &ndash; Sep 2015</span>
+              </div>
+              <ul>
+                <li>Developed and optimized Oracle PL/SQL procedures, packages, and triggers to strengthen database performance and integrity, transitioning into Hadoop Big Data ETL engineering.</li>
+              </ul>
             </div>
-            <h3>Associate Consultant / Software Engineer &mdash; Capgemini</h3>
-            <ul>
-              <li>Developed and optimized Oracle PL/SQL procedures, packages, and triggers for database performance and data integrity, transitioning into Hadoop Big Data ETL development.</li>
-            </ul>
           </article>
         </div>
 
-        <div class="edu-grid">
-          <div class="edu-card">
-            <span class="edu-year">2012 – 2013</span>
+        <div class="edu-strip reveal">
+          <div class="edu-tile">
+            <span class="mono-label">2012 &ndash; 2013</span>
             <h4>Post Graduate Diploma</h4>
             <p>Centre for Development of Advanced Computing (CDAC)</p>
           </div>
-          <div class="edu-card">
-            <span class="edu-year">2007 – 2011</span>
-            <h4>B.Tech. &mdash; Information Technology</h4>
+          <div class="edu-tile">
+            <span class="mono-label">2007 &ndash; 2011</span>
+            <h4>Bachelor of Technology (B.Tech.) &mdash; Information Technology</h4>
             <p>Uttar Pradesh Technical University (UPTU)</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills Matrix -->
-    <section class="section" id="skills">
+    <!-- 6. Technical Stack -->
+    <section class="tint-band hairline-top" id="skills">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="eyebrow">Technical Depth</span>
-            <h2>Core Stack &amp; Capabilities</h2>
+            <span class="mono-eyebrow">&mdash; 05 / TOOLKIT</span>
+            <h2>Core stack <span class="muted-inline">&amp; production depth.</span></h2>
           </div>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Big Data &amp; Distributed Systems</h3>
-            <div class="skill-chips">
-              <span>Apache Spark (8+ yrs)</span>
-              <span>PySpark (7+ yrs)</span>
-              <span>Hive (10+ yrs)</span>
-              <span>Hadoop</span>
-              <span>Scala</span>
-              <span>Sqoop</span>
-              <span>Flume</span>
-              <span>Performance Tuning</span>
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <h4>Big Data &amp; Distributed Processing</h4>
+            <div class="chip-row">
+              <span>Apache Spark (8+ yrs)</span><span>PySpark (7+ yrs)</span><span>Hive (10+ yrs)</span>
+              <span>Hadoop</span><span>Scala</span><span>Sqoop</span><span>Flume</span><span>Performance Tuning</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <h3>Cloud, Warehousing &amp; Databases</h3>
-            <div class="skill-chips">
-              <span>SQL (12+ yrs)</span>
-              <span>Snowflake / Snowpark (6+ yrs)</span>
-              <span>Azure Databricks (6+ yrs)</span>
-              <span>Azure Data Factory (6+ yrs)</span>
-              <span>Azure Data Lake</span>
-              <span>GCP BigQuery (6+ yrs)</span>
-              <span>Dataproc &amp; Dataflow</span>
-              <span>Oracle PL/SQL</span>
-              <span>Qdrant</span>
+          <div class="stack-card reveal">
+            <h4>Cloud, Warehousing &amp; Databases</h4>
+            <div class="chip-row">
+              <span>SQL (12+ yrs)</span><span>Snowflake / Snowpark (6+ yrs)</span><span>Azure Databricks (6+ yrs)</span>
+              <span>Azure Data Factory (6+ yrs)</span><span>Azure Data Lake</span><span>GCP BigQuery (6+ yrs)</span>
+              <span>Dataproc &amp; Dataflow</span><span>Oracle PL/SQL</span><span>Qdrant</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <h3>Generative AI, Agents &amp; Backend</h3>
-            <div class="skill-chips">
-              <span>Python (7+ yrs)</span>
-              <span>Hybrid RAG (BM25 + RRF)</span>
-              <span>LLMs &amp; Rerankers</span>
-              <span>Agentic AI</span>
-              <span>LangGraph</span>
-              <span>CrewAI</span>
-              <span>Google ADK</span>
-              <span>Model Context Protocol (MCP)</span>
-              <span>Vision OCR</span>
-              <span>FastAPI &amp; Pydantic</span>
-              <span>Pytest</span>
+          <div class="stack-card reveal">
+            <h4>Generative AI, Agents &amp; Backend</h4>
+            <div class="chip-row">
+              <span>Python (7+ yrs)</span><span>Hybrid RAG (BM25 + RRF)</span><span>Neural Reranking</span>
+              <span>LLMs</span><span>Agentic AI</span><span>LangGraph</span><span>CrewAI</span><span>Google ADK</span>
+              <span>MCP 2.x</span><span>Vision OCR</span><span>FastAPI &amp; Pydantic</span><span>Pytest</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <h3>Engineering &amp; Delivery</h3>
-            <div class="skill-chips">
-              <span>Data Architecture</span>
-              <span>ETL / ELT Pipelines</span>
-              <span>Data Modeling</span>
-              <span>Shell Scripting</span>
-              <span>Git &amp; Bitbucket</span>
-              <span>GitHub Actions CI/CD</span>
-              <span>Cognos</span>
-              <span>QlikView</span>
+          <div class="stack-card reveal">
+            <h4>Engineering, Governance &amp; DevOps</h4>
+            <div class="chip-row">
+              <span>Data Architecture</span><span>ETL / ELT Frameworks</span><span>Data Modeling</span>
+              <span>Shell Scripting</span><span>Git &amp; Bitbucket</span><span>GitHub Actions CI/CD</span>
+              <span>Cognos</span><span>QlikView</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Connect Section (Zero PII) -->
-    <section class="section alt-bg" id="connect">
+    <!-- 7. Obsidian Connect & Footer (Zero PII) -->
+    <footer class="obsidian-footer" id="connect">
       <div class="container">
-        <div class="connect-box">
+        <div class="footer-hero reveal">
           <div>
-            <span class="eyebrow">Open to Senior / Lead / Architect Roles (Hybrid &bull; Delhi NCR)</span>
-            <h2>Let's Connect</h2>
-            <p>
-              Explore open-source repositories on GitHub or reach out directly via LinkedIn for Lead Data Engineering, Cloud Architecture, and Production GenAI / Agentic Systems opportunities.
+            <span class="mono-eyebrow light">&mdash; 06 / CONNECT</span>
+            <h2 class="light-h2">Available for Lead Data &amp; AI Systems roles.</h2>
+            <p class="footer-copy">
+              Targeting Lead / Staff / Principal Data Engineering, Cloud Architecture, and Production GenAI roles (Hybrid &bull; Delhi NCR). Connect directly via LinkedIn or explore codebases on GitHub.
             </p>
           </div>
-          <div class="connect-actions">
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a>
-            <a class="btn btn-outline" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">View GitHub</a>
+          <div class="footer-cta-group">
+            <a class="btn-pill btn-cobalt" href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">Message on LinkedIn &nearr;</a>
+            <a class="btn-pill btn-dark-outline" href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">Explore GitHub &nearr;</a>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <span>Chirag Tyagi &bull; Lead Data &amp; AI Systems Engineer &bull; Noida, India</span>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/chirag-tyagi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/CHIRAG-TYAGI" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <div class="footer-bottom">
+          <div class="footer-meta">
+            <span id="istClock">Noida, India &mdash; IST</span>
+            <span>Zero-PII Portfolio &middot; Built with Semantic HTML, CSS &amp; Vanilla JS</span>
+          </div>
+          <a class="back-top" href="#top">Back to top &uarr;</a>
+        </div>
+
+        <div class="giant-wordmark" aria-hidden="true">chirag.tyagi</div>
       </div>
-    </div>
-  </footer>
+    </footer>
+  </main>
 
   <script src="script.js"></script>
 </body>
